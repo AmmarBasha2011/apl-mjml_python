@@ -1,20 +1,20 @@
 {
-  "name": "mjml_python",
-  "package": "mjml-python",
-  "version": "1.0.0",
-  "title": "مكتبة mjml_python — مكتبة mjml للغة APL للغة APL",
-  "description": "مكتبة mjml للغة APL. كلمات عربية للغة APL تلف حزمة mjml.",
-  "entry": "mjml_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mjml-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mjml_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mjml_python"
+ "name": "mjml_python",
+ "package": "mjml-python",
+ "version": "1.0.0",
+ "title": "مكتبة mjml_python للغة APL",
+ "description": "مكتبة mjml للغة APL. كلمات عربية للغة APL تلف حزمة mjml.",
+ "entry": "mjml_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mjml-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mjml_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mjml_python"
 }
